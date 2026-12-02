@@ -1,0 +1,188 @@
+Transaction ID,Transaction Date,Description,Transaction Type,Revenue,Expense,Category,Payment Method,Opening Balance,Closing Balance
+TXN1002,2025-01-01,Monthly Salaries Payment,Expense,0.0,60750.32,Salaries,Bank Transfer,500000.0,439249.68
+TXN1006,2025-01-02,Subscription Revenue - Client Invoice #765,Income,25965.13,0.0,Subscription Revenue,Bank Transfer,439249.68,465214.81
+TXN1005,2025-01-02,Product Sales - Client Invoice #617,Income,61397.85,0.0,Product Sales,Bank Transfer,465214.81,526612.66
+TXN1010,2025-01-04,Utilities - Vendor Bill #552,Expense,0.0,4580.3,Utilities,Cash,526612.66,522032.36
+TXN1015,2025-01-05,Utilities - Vendor Bill #850,Expense,0.0,5667.84,Utilities,Bank Transfer,522032.36,516364.52
+TXN1001,2025-01-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,516364.52,491364.52
+TXN1003,2025-01-09,Product Sales - Client Invoice #204,Income,55465.34,0.0,Product Sales,Bank Transfer,491364.52,546829.86
+TXN1011,2025-01-10,COGS - Vendor Bill #749,Expense,0.0,45540.61,COGS,UPI,546829.86,501289.25
+TXN1009,2025-01-12,Software & Cloud - Vendor Bill #544,Expense,0.0,6554.79,Software & Cloud,UPI,501289.25,494734.46
+TXN1013,2025-01-13,Travel & Operations - Vendor Bill #271,Expense,0.0,8307.46,Travel & Operations,UPI,494734.46,486427.0
+TXN1012,2025-01-14,,Expense,0.0,39321.42,COGS,Cash,486427.0,447105.58
+TXN1007,2025-01-19,Consulting Services - Client Invoice #703,Income,42124.23,0.0,Consulting Services,UPI,447105.58,489229.81
+TXN1014,2025-01-23,Marketing - Vendor Bill #281,Expense,0.0,23915.23,Marketing,NEFT,489229.81,465314.58
+TXN1004,2025-01-25,Subscription Revenue - Client Invoice #532,Income,22608.16,0.0,Subscription Revenue,NEFT,465314.58,487922.74
+TXN1008,2025-01-27,Product Sales - Client Invoice #263,Income,101910.55,0.0,Product Sales,Bank Transfer,487922.74,589833.29
+TXN1017,2025-02-01,Monthly Salaries Payment,Expense,0.0,70658.12,Salaries,Bank Transfer,589833.29,519175.17
+TXN1030,2025-02-04,Utilities - Vendor Bill #679,Expense,0.0,6289.72,Utilities,Cash,519175.17,512885.45
+TXN1023,2025-02-04,Product Sales - Client Invoice #680,Income,113485.21,0.0,Product Sales,Bank Transfer,512885.45,626370.66
+TXN1016,2025-02-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,626370.66,601370.66
+TXN1025,2025-02-06,Software & Cloud - Vendor Bill #774,Expense,0.0,6396.3,Software & Cloud,Cash,601370.66,594974.36
+TXN1020,2025-02-07,Consulting Services - Client Invoice #755,Income,50870.05,0.0,Consulting Services,Bank Transfer,594974.36,645844.41
+TXN1022,2025-02-09,Product Sales - Client Invoice #510,Income,105378.44,0.0,Product Sales,UPI,645844.41,751222.85
+TXN1031,2025-02-10,Travel & Operations - Vendor Bill #211,Expense,0.0,16329.36,Travel & Operations,UPI,751222.85,734893.49
+TXN1026,2025-02-10,Travel & Operations - Vendor Bill #797,Expense,0.0,11141.21,Travel & Operations,Credit Card,734893.49,723752.28
+TXN1018,2025-02-10,Subscription Revenue - Client Invoice #763,Income,48099.64,0.0,Subscription Revenue,NEFT,723752.28,771851.92
+TXN1024,2025-02-12,Product Sales - Client Invoice #505,Income,94157.9,0.0,Product Sales,Bank Transfer,771851.92,866009.82
+TXN1027,2025-02-13,Marketing - Vendor Bill #341,Expense,0.0,27951.86,Marketing,Cash,866009.82,838057.96
+TXN1028,2025-02-17,COGS - Vendor Bill #312,Expense,0.0,46452.38,COGS,NEFT,838057.96,791605.58
+TXN1021,2025-02-19,Product Sales - Client Invoice #963,Income,96346.07,0.0,Product Sales,NEFT,791605.58,887951.65
+TXN1019,2025-02-21,Subscription Revenue - Client Invoice #846,Income,25134.16,0.0,Subscription Revenue,NEFT,887951.65,913085.81
+TXN1029,2025-02-22,Marketing - Vendor Bill #632,Expense,0.0,24257.43,Marketing,Cash,913085.81,888828.38
+TXN1033,2025-03-01,Monthly Salaries Payment,Expense,0.0,76109.11,Salaries,Bank Transfer,888828.38,812719.27
+TXN1040,2025-03-02,COGS - Vendor Bill #514,Expense,0.0,52518.45,COGS,NEFT,812719.27,760200.82
+TXN1041,2025-03-03,Marketing - Vendor Bill #280,Expense,0.0,25804.17,Marketing,UPI,760200.82,734396.65
+TXN1032,2025-03-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,734396.65,709396.65
+TXN1043,2025-03-06,Utilities - Vendor Bill #369,Expense,0.0,9681.09,Utilities,Bank Transfer,709396.65,699715.56
+TXN1035,2025-03-07,Consulting Services - Client Invoice #839,Income,30178.49,0.0,Consulting Services,Bank Transfer,699715.56,729894.05
+TXN1038,2025-03-08,Product Sales - Client Invoice #265,Income,73043.54,0.0,Product Sales,Bank Transfer,729894.05,802937.59
+TXN1036,2025-03-10,Subscription Revenue - Client Invoice #619,Income,42858.87,0.0,Subscription Revenue,NEFT,802937.59,845796.46
+TXN1046,2025-03-16,Travel & Operations - Vendor Bill #453,Expense,0.0,11417.83,Travel & Operations,NEFT,845796.46,834378.63
+TXN1044,2025-03-18,Urgent Bulk Travel & Operations Charge,Expense,0.0,49849.47,Travel & Operations,Cash,834378.63,784529.16
+TXN1037,2025-03-22,Consulting Services - Client Invoice #619,Income,76291.81,0.0,Consulting Services,Bank Transfer,784529.16,860820.97
+TXN1042,2025-03-25,Utilities - Vendor Bill #745,Expense,0.0,8896.14,Utilities,NEFT,860820.97,851924.83
+TXN1034,2025-03-26,Subscription Revenue - Client Invoice #400,Income,30205.26,0.0,Subscription Revenue,UPI,851924.83,882130.09
+TXN1045,2025-03-26,Marketing - Vendor Bill #608,Expense,0.0,22833.08,Marketing,Bank Transfer,882130.09,859297.01
+TXN1039,2025-03-26,Subscription Revenue - Client Invoice #713,Income,47554.8,0.0,Subscription Revenue,UPI,859297.01,906851.81
+TXN1048,2025-04-01,Monthly Salaries Payment,Expense,0.0,60631.03,Salaries,Bank Transfer,906851.81,846220.78
+TXN1051,2025-04-04,Subscription Revenue - Client Invoice #785,Income,27140.14,0.0,Subscription Revenue,UPI,846220.78,873360.92
+TXN1047,2025-04-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,873360.92,848360.92
+TXN1062,2025-04-07,Utilities - Vendor Bill #599,Expense,0.0,4012.93,Utilities,Bank Transfer,848360.92,844347.99
+TXN1052,2025-04-08,,Income,23969.36,0.0,Subscription Revenue,Bank Transfer,844347.99,868317.35
+TXN1054,2025-04-08,Product Sales - Client Invoice #541,Income,52269.81,0.0,Product Sales,UPI,868317.35,920587.16
+TXN1049,2025-04-09,Subscription Revenue - Client Invoice #172,Income,26606.52,0.0,Subscription Revenue,Bank Transfer,920587.16,947193.68
+TXN1057,2025-04-09,Marketing - Vendor Bill #659,Expense,0.0,13423.76,Marketing,NEFT,947193.68,933769.92
+TXN1055,2025-04-15,Consulting Services - Client Invoice #846,Income,55686.36,0.0,Consulting Services,NEFT,933769.92,989456.28
+TXN1061,2025-04-15,Utilities - Vendor Bill #610,Expense,0.0,6888.15,Utilities,UPI,989456.28,982568.13
+TXN1058,2025-04-15,Marketing - Vendor Bill #455,Expense,0.0,15013.81,Marketing,UPI,982568.13,967554.32
+TXN1059,2025-04-16,Travel & Operations - Vendor Bill #867,Expense,0.0,7174.9,Travel & Operations,Cash,967554.32,960379.42
+TXN1053,2025-04-17,Product Sales - Client Invoice #926,Income,103846.46,0.0,Product Sales,UPI,960379.42,1064225.88
+TXN1056,2025-04-22,COGS - Vendor Bill #547,Expense,0.0,22121.44,COGS,UPI,1064225.88,1042104.44
+TXN1050,2025-04-22,Product Sales - Client Invoice #132,Income,62170.63,0.0,Product Sales,UPI,1042104.44,1104275.07
+TXN1063,2025-04-27,Utilities - Vendor Bill #769,Expense,0.0,5711.5,Utilities,Credit Card,1104275.07,1098563.57
+TXN1060,2025-04-28,COGS - Vendor Bill #442,Expense,0.0,53914.87,COGS,NEFT,1098563.57,1044648.7
+TXN1065,2025-05-01,Monthly Salaries Payment,Expense,0.0,68901.23,Salaries,Bank Transfer,1044648.7,975747.47
+TXN1067,2025-05-03,Product Sales - Client Invoice #614,Income,88813.32,0.0,Product Sales,Bank Transfer,975747.47,1064560.79
+TXN1077,2025-05-04,Marketing - Vendor Bill #361,Expense,0.0,16651.49,Marketing,Credit Card,1064560.79,1047909.3
+TXN1069,2025-05-04,Subscription Revenue - Client Invoice #982,Income,22038.83,0.0,Subscription Revenue,NEFT,1047909.3,1069948.13
+TXN1064,2025-05-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1069948.13,1044948.13
+TXN1068,2025-05-07,Product Sales - Client Invoice #182,Income,117058.42,0.0,Product Sales,NEFT,1044948.13,1162006.55
+TXN1070,2025-05-14,Product Sales - Client Invoice #683,Income,115619.71,0.0,Product Sales,NEFT,1162006.55,1277626.26
+TXN1075,2025-05-16,Travel & Operations - Vendor Bill #302,Expense,0.0,17981.45,Travel & Operations,UPI,1277626.26,1259644.81
+TXN1076,2025-05-19,Marketing - Vendor Bill #335,Expense,0.0,19105.92,Marketing,Bank Transfer,1259644.81,1240538.89
+TXN1066,2025-05-20,Subscription Revenue - Client Invoice #865,Income,36265.86,0.0,Subscription Revenue,UPI,1240538.89,1276804.75
+TXN1072,2025-05-20,Travel & Operations - Vendor Bill #467,Expense,0.0,9796.44,Travel & Operations,NEFT,1276804.75,1267008.31
+TXN1071,2025-05-21,COGS - Vendor Bill #629,Expense,0.0,41678.35,COGS,Cash,1267008.31,1225329.96
+TXN1074,2025-05-23,Software & Cloud - Vendor Bill #274,Expense,0.0,9572.25,Software & Cloud,UPI,1225329.96,1215757.71
+TXN1073,2025-05-23,Software & Cloud - Vendor Bill #605,Expense,0.0,7386.86,Software & Cloud,NEFT,1215757.71,1208370.85
+TXN1078,2025-05-28,Travel & Operations - Vendor Bill #826,Expense,0.0,14442.48,Travel & Operations,Cash,1208370.85,1193928.37
+TXN1080,2025-06-01,Monthly Salaries Payment,Expense,0.0,84513.12,Salaries,Bank Transfer,1193928.37,1109415.25
+TXN1088,2025-06-02,COGS - Vendor Bill #352,Expense,0.0,22633.54,COGS,Cash,1109415.25,1086781.71
+TXN1089,2025-06-03,Software & Cloud - Vendor Bill #351,Expense,0.0,10825.1,Software & Cloud,Credit Card,1086781.71,1075956.61
+TXN1086,2025-06-03,Product Sales - Client Invoice #233,Income,70016.74,0.0,Product Sales,Bank Transfer,1075956.61,1145973.35
+TXN1079,2025-06-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1145973.35,1120973.35
+TXN1082,2025-06-05,Product Sales - Client Invoice #259,Income,100681.25,0.0,Product Sales,UPI,1120973.35,1221654.6
+TXN1090,2025-06-06,COGS - Vendor Bill #240,Expense,0.0,30789.04,COGS,Bank Transfer,1221654.6,1190865.56
+TXN1087,2025-06-07,Utilities - Vendor Bill #637,Expense,0.0,7310.08,Utilities,Cash,1190865.56,1183555.48
+TXN1091,2025-06-08,Marketing - Vendor Bill #562,Expense,0.0,22004.8,Marketing,Cash,1183555.48,1161550.68
+TXN1085,2025-06-10,Product Sales - Client Invoice #533,Income,51922.39,0.0,Product Sales,UPI,1161550.68,1213473.07
+TXN1083,2025-06-11,Subscription Revenue - Client Invoice #451,Income,26318.89,0.0,Subscription Revenue,NEFT,1213473.07,1239791.96
+TXN1092,2025-06-15,Travel & Operations - Vendor Bill #442,Expense,0.0,14993.73,Travel & Operations,NEFT,1239791.96,1224798.23
+TXN1081,2025-06-23,Product Sales - Client Invoice #237,Income,115419.75,0.0,Product Sales,UPI,1224798.23,1340217.98
+TXN1084,2025-06-23,Subscription Revenue - Client Invoice #617,Income,45587.38,0.0,Subscription Revenue,UPI,1340217.98,1385805.36
+TXN1093,2025-06-27,Marketing - Vendor Bill #225,Expense,0.0,25865.49,Marketing,NEFT,1385805.36,1359939.87
+TXN1095,2025-07-01,Monthly Salaries Payment,Expense,0.0,69965.56,Salaries,Bank Transfer,1359939.87,1289974.31
+TXN1107,2025-07-02,Travel & Operations - Vendor Bill #751,Expense,0.0,17106.9,Travel & Operations,NEFT,1289974.31,1272867.41
+TXN1103,2025-07-02,Urgent Bulk COGS Charge,Expense,0.0,228133.53,COGS,NEFT,1272867.41,1044733.88
+TXN1098,2025-07-03,Consulting Services - Client Invoice #936,Income,42233.85,0.0,Consulting Services,UPI,1044733.88,1086967.73
+TXN1094,2025-07-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1086967.73,1061967.73
+TXN1100,2025-07-09,Product Sales - Client Invoice #508,Income,94502.49,0.0,Product Sales,UPI,1061967.73,1156470.22
+TXN1101,2025-07-10,Product Sales - Client Invoice #385,Income,117516.68,0.0,Product Sales,UPI,1156470.22,1273986.9
+TXN1097,2025-07-10,Product Sales - Client Invoice #210,Income,104053.09,0.0,Product Sales,UPI,1273986.9,1378039.99
+TXN1099,2025-07-13,Consulting Services - Client Invoice #992,Income,75129.5,0.0,Consulting Services,NEFT,1378039.99,1453169.49
+TXN1105,2025-07-13,Software & Cloud - Vendor Bill #723,Expense,0.0,9363.94,Software & Cloud,UPI,1453169.49,1443805.55
+TXN1108,2025-07-13,Utilities - Vendor Bill #880,Expense,0.0,4419.84,Utilities,Bank Transfer,1443805.55,1439385.71
+TXN1106,2025-07-14,Travel & Operations - Vendor Bill #245,Expense,0.0,8280.95,Travel & Operations,Credit Card,1439385.71,1431104.76
+TXN1102,2025-07-18,Utilities - Vendor Bill #749,Expense,0.0,8077.11,Utilities,Bank Transfer,1431104.76,1423027.65
+TXN1104,2025-07-20,Software & Cloud - Vendor Bill #810,Expense,0.0,5382.57,Software & Cloud,Credit Card,1423027.65,1417645.08
+TXN1109,2025-07-21,Software & Cloud - Vendor Bill #327,Expense,0.0,11633.87,Software & Cloud,Bank Transfer,1417645.08,1406011.21
+TXN1096,2025-07-27,Subscription Revenue - Client Invoice #930,Income,45921.92,0.0,Subscription Revenue,NEFT,1406011.21,1451933.13
+TXN1111,2025-08-01,Monthly Salaries Payment,Expense,0.0,80006.79,Salaries,Bank Transfer,1451933.13,1371926.34
+TXN1125,2025-08-03,Travel & Operations - Vendor Bill #324,Expense,0.0,8990.38,Travel & Operations,Credit Card,1371926.34,1362935.96
+TXN1110,2025-08-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1362935.96,1337935.96
+TXN1114,2025-08-07,Subscription Revenue - Client Invoice #515,Income,37073.16,0.0,Subscription Revenue,Bank Transfer,1337935.96,1375009.12
+TXN1118,2025-08-07,COGS - Vendor Bill #879,Expense,0.0,29932.52,COGS,Cash,1375009.12,1345076.6
+TXN1120,2025-08-09,Marketing - Vendor Bill #247,Expense,0.0,12652.37,Marketing,NEFT,1345076.6,1332424.23
+TXN1119,2025-08-12,COGS - Vendor Bill #440,Expense,0.0,48644.82,COGS,Bank Transfer,1332424.23,1283779.41
+TXN1112,2025-08-14,Subscription Revenue - Client Invoice #230,Income,28869.66,0.0,Subscription Revenue,NEFT,1283779.41,1312649.07
+TXN1123,2025-08-14,Marketing - Vendor Bill #205,Expense,0.0,12656.28,Marketing,UPI,1312649.07,1299992.79
+TXN1113,2025-08-15,Subscription Revenue - Client Invoice #793,Income,48210.91,0.0,Subscription Revenue,Bank Transfer,1299992.79,1348203.7
+TXN1122,2025-08-15,Travel & Operations - Vendor Bill #593,Expense,0.0,8333.22,Travel & Operations,Credit Card,1348203.7,1339870.48
+TXN1117,2025-08-16,Consulting Services - Client Invoice #623,Income,67159.5,0.0,Consulting Services,UPI,1339870.48,1407029.98
+TXN1121,2025-08-17,Travel & Operations - Vendor Bill #274,Expense,0.0,16196.85,Travel & Operations,Credit Card,1407029.98,1390833.13
+TXN1124,2025-08-26,Utilities - Vendor Bill #730,Expense,0.0,5313.05,Utilities,Credit Card,1390833.13,1385520.08
+TXN1116,2025-08-27,Subscription Revenue - Client Invoice #429,Income,38199.85,0.0,Subscription Revenue,UPI,1385520.08,1423719.93
+TXN1115,2025-08-28,Product Sales - Client Invoice #315,Income,67790.62,0.0,Product Sales,UPI,1423719.93,1491510.55
+TXN1127,2025-09-01,Monthly Salaries Payment,Expense,0.0,73939.3,Salaries,Bank Transfer,1491510.55,1417571.25
+TXN1126,2025-09-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1417571.25,1392571.25
+TXN1135,2025-09-06,Marketing - Vendor Bill #617,Expense,0.0,11156.12,Marketing,Bank Transfer,1392571.25,1381415.13
+TXN1141,2025-09-09,Software & Cloud - Vendor Bill #229,Expense,0.0,9358.36,Software & Cloud,Credit Card,1381415.13,1372056.77
+TXN1131,2025-09-10,Product Sales - Client Invoice #383,Income,107989.72,0.0,Product Sales,Bank Transfer,1372056.77,1480046.49
+TXN1142,2025-09-12,Utilities - Vendor Bill #678,Expense,0.0,8345.09,Utilities,NEFT,1480046.49,1471701.4
+TXN1137,2025-09-14,Travel & Operations - Vendor Bill #220,Expense,0.0,17352.74,Travel & Operations,Cash,1471701.4,1454348.66
+TXN1138,2025-09-14,Utilities - Vendor Bill #560,Expense,0.0,4035.38,Utilities,Bank Transfer,1454348.66,1450313.28
+TXN1130,2025-09-16,Product Sales - Client Invoice #586,Income,100774.16,0.0,Product Sales,UPI,1450313.28,1551087.44
+TXN1132,2025-09-17,Subscription Revenue - Client Invoice #550,Income,27177.38,0.0,Subscription Revenue,NEFT,1551087.44,1578264.82
+TXN1134,2025-09-19,Product Sales - Client Invoice #336,Income,55378.05,0.0,Product Sales,UPI,1578264.82,1633642.87
+TXN1128,2025-09-19,Subscription Revenue - Client Invoice #873,Income,29518.94,0.0,Subscription Revenue,UPI,1633642.87,1663161.81
+TXN1136,2025-09-19,Utilities - Vendor Bill #411,Expense,0.0,6494.65,Utilities,Credit Card,1663161.81,1656667.16
+TXN1129,2025-09-21,Subscription Revenue - Client Invoice #536,Income,46760.61,0.0,Subscription Revenue,Bank Transfer,1656667.16,1703427.77
+TXN1133,2025-09-24,Consulting Services - Client Invoice #443,Income,42897.15,0.0,Consulting Services,UPI,1703427.77,1746324.92
+TXN1140,2025-09-25,Urgent Bulk Travel & Operations Charge,Expense,0.0,70192.89,Travel & Operations,Credit Card,1746324.92,1676132.03
+TXN1139,2025-09-26,Utilities - Vendor Bill #629,Expense,0.0,9120.69,Utilities,Cash,1676132.03,1667011.34
+TXN1144,2025-10-01,Monthly Salaries Payment,Expense,0.0,76023.71,Salaries,Bank Transfer,1667011.34,1590987.63
+TXN1150,2025-10-03,Consulting Services - Client Invoice #170,Income,42332.22,0.0,Consulting Services,Bank Transfer,1590987.63,1633319.85
+TXN1143,2025-10-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1633319.85,1608319.85
+TXN1154,2025-10-07,Travel & Operations - Vendor Bill #317,Expense,0.0,13286.97,Travel & Operations,NEFT,1608319.85,1595032.88
+TXN1147,2025-10-10,Consulting Services - Client Invoice #565,Income,48004.4,0.0,Consulting Services,UPI,1595032.88,1643037.28
+TXN1149,2025-10-10,Product Sales - Client Invoice #867,Income,80273.01,0.0,Product Sales,Bank Transfer,1643037.28,1723310.29
+TXN1155,2025-10-11,COGS - Vendor Bill #519,Expense,0.0,40253.97,COGS,Cash,1723310.29,1683056.32
+TXN1148,2025-10-12,Consulting Services - Client Invoice #951,Income,45304.11,0.0,Consulting Services,UPI,1683056.32,1728360.43
+TXN1146,2025-10-15,Product Sales - Client Invoice #286,Income,110013.85,0.0,Product Sales,NEFT,1728360.43,1838374.28
+TXN1153,2025-10-20,Marketing - Vendor Bill #462,Expense,0.0,18370.61,Marketing,Bank Transfer,1838374.28,1820003.67
+TXN1145,2025-10-20,Subscription Revenue - Client Invoice #185,Income,39889.99,0.0,Subscription Revenue,Bank Transfer,1820003.67,1859893.66
+TXN1152,2025-10-21,Marketing - Vendor Bill #684,Expense,0.0,14293.81,Marketing,UPI,1859893.66,1845599.85
+TXN1156,2025-10-23,Utilities - Vendor Bill #403,Expense,0.0,6379.93,Utilities,UPI,1845599.85,1839219.92
+TXN1151,2025-10-26,COGS - Vendor Bill #404,Expense,0.0,53236.41,COGS,UPI,1839219.92,1785983.51
+TXN1158,2025-11-01,Monthly Salaries Payment,Expense,0.0,84917.15,Salaries,Bank Transfer,1785983.51,1701066.36
+TXN1159,2025-11-05,Subscription Revenue - Client Invoice #970,Income,43174.43,0.0,Subscription Revenue,Bank Transfer,1701066.36,1744240.79
+TXN1157,2025-11-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1744240.79,1719240.79
+TXN1169,2025-11-07,Utilities - Vendor Bill #464,Expense,0.0,5272.72,Utilities,Bank Transfer,1719240.79,1713968.07
+TXN1170,2025-11-10,Travel & Operations - Vendor Bill #482,Expense,0.0,14414.21,Travel & Operations,Cash,1713968.07,1699553.86
+TXN1167,2025-11-10,Utilities - Vendor Bill #675,Expense,0.0,5463.18,Utilities,Cash,1699553.86,1694090.68
+TXN1161,2025-11-13,Subscription Revenue - Client Invoice #479,Income,32851.34,0.0,Subscription Revenue,NEFT,1694090.68,1726942.02
+TXN1162,2025-11-18,Subscription Revenue - Client Invoice #969,Income,30236.94,0.0,Subscription Revenue,UPI,1726942.02,1757178.96
+TXN1168,2025-11-21,Utilities - Vendor Bill #706,Expense,0.0,6018.38,Utilities,Bank Transfer,1757178.96,1751160.58
+TXN1160,2025-11-21,Product Sales - Client Invoice #679,Income,104717.04,0.0,Product Sales,NEFT,1751160.58,1855877.62
+TXN1165,2025-11-21,Travel & Operations - Vendor Bill #676,Expense,0.0,15295.7,Travel & Operations,Credit Card,1855877.62,1840581.92
+TXN1164,2025-11-24,Marketing - Vendor Bill #734,Expense,0.0,17838.77,Marketing,Bank Transfer,1840581.92,1822743.15
+TXN1163,2025-11-28,Consulting Services - Client Invoice #470,Income,35804.64,0.0,Consulting Services,Bank Transfer,1822743.15,1858547.79
+TXN1166,2025-11-28,Travel & Operations - Vendor Bill #451,Expense,0.0,9220.75,Travel & Operations,UPI,1858547.79,1849327.04
+TXN1172,2025-12-01,Monthly Salaries Payment,Expense,0.0,88441.88,Salaries,Bank Transfer,1849327.04,1760885.16
+TXN1171,2025-12-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,1760885.16,1735885.16
+TXN1180,2025-12-05,Travel & Operations - Vendor Bill #389,Expense,0.0,17410.53,Travel & Operations,NEFT,1735885.16,1718474.63
+TXN1184,2025-12-06,Software & Cloud - Vendor Bill #255,Expense,0.0,5455.16,Software & Cloud,Cash,1718474.63,1713019.47
+TXN1181,2025-12-08,Utilities - Vendor Bill #803,Expense,0.0,5659.0,Utilities,Cash,1713019.47,1707360.47
+TXN1173,2025-12-09,Subscription Revenue - Client Invoice #668,Income,32192.84,0.0,Subscription Revenue,NEFT,1707360.47,1739553.31
+TXN1183,2025-12-09,Software & Cloud - Vendor Bill #214,Expense,0.0,6794.42,Software & Cloud,Cash,1739553.31,1732758.89
+TXN1179,2025-12-10,Marketing - Vendor Bill #397,Expense,0.0,12171.81,Marketing,Bank Transfer,1732758.89,1720587.08
+TXN1185,2025-12-11,Marketing - Vendor Bill #702,Expense,0.0,21481.65,Marketing,UPI,1720587.08,1699105.43
+TXN1178,2025-12-12,Software & Cloud - Vendor Bill #477,Expense,0.0,12028.55,Software & Cloud,Bank Transfer,1699105.43,1687076.88
+TXN1177,2025-12-17,Subscription Revenue - Client Invoice #535,Income,35927.66,0.0,Subscription Revenue,Bank Transfer,1687076.88,1723004.54
+TXN1182,2025-12-21,Software & Cloud - Vendor Bill #398,Expense,0.0,14805.11,Software & Cloud,Bank Transfer,1723004.54,1708199.43
+TXN1176,2025-12-24,Product Sales - Client Invoice #695,Income,67965.45,0.0,Product Sales,UPI,1708199.43,1776164.88
+TXN1174,2025-12-24,Consulting Services - Client Invoice #602,Income,65524.66,0.0,Consulting Services,UPI,1776164.88,1841689.54
+TXN1175,2025-12-27,Product Sales - Client Invoice #326,Income,51979.0,0.0,Product Sales,UPI,1841689.54,1893668.54
+TXN1001,2025-01-05,Monthly Rent Payment,Expense,0.0,25000.0,Rent,Bank Transfer,516364.52,491364.52
+TXN1020,2025-02-07,Consulting Services - Client Invoice #755,Income,50870.05,0.0,Consulting Services,Bank Transfer,594974.36,645844.41
